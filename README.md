@@ -26,6 +26,10 @@ A complete LinkedIn content system: framework for creating posts and long-form a
 
 **Detailed overview:** [LinkedIn-Content-Skills/README.md](LinkedIn-Content-Skills/README.md)
 
+### [Event-Prep-Skill/](Event-Prep-Skill/)
+
+`eventprep` — Cursor / Claude Code skill that turns a call, podcast, or talk into a four-stage HTML one-pager and publishes it as a gistpreview link. Copy [`.cursor/skills/eventprep`](Event-Prep-Skill/.cursor/skills/eventprep) or [`.claude/skills/eventprep`](Event-Prep-Skill/.claude/skills/eventprep) into your skills directory.
+
 ---
 
 ## Who this is for
@@ -51,7 +55,7 @@ A complete LinkedIn content system: framework for creating posts and long-form a
 
 - **Tone of voice for specific people** (Digital Identity Profiles of named authors + Voice Vocabularies) — these are personal artifacts and aren't published. Templates for building your own are included.
 - **Sample published posts** of specific authors (short-form) — each team builds its own library from its own posts. Articles are public on LinkedIn Pulse, so 5 examples are included.
-- **Specific Claude Code slash commands tied to our internal infrastructure** (PR comments for journalists, event skills, partnership ops) — that's a separate domain. This repo covers only the LinkedIn content + Articles + GEO layer.
+- **Other internal ops skills** (PR comments for journalists, partnership ops, the rest of the webinar pipeline) — still unpublished. `eventprep` is the exception; see [Event-Prep-Skill/](Event-Prep-Skill/).
 - **LinkedIn Learning transcripts section** — copyright; instead, we provide a meta-prompt for building your own distillation ([LinkedIn-Learning-Synthesis-Prompt.md](LinkedIn-Content-Skills/LinkedIn-Learning-Synthesis-Prompt.md)).
 - **LinkedIn GEO Guide PDF (external)** and **GEO Checklist PDF** — third-party copyright. Used as reference; the methodology has been synthesized into our open documents.
 
